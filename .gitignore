@@ -1,0 +1,8 @@
+myvenv
+dataset
+model_traning.ipynb
+__pycache__/
+*.pyc
+*.pkl
+*.ipynb_checkpoints
+.env
